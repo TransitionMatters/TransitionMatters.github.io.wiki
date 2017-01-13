@@ -1,4 +1,9 @@
-This Wiki aims at ChangeMakers ([definition ChangeMaker](https://www.youtube.com/watch?v=cpkRvc-sOKk&feature=youtu.be)) in Urban Development and therefore the society in general. In dutch we speak of Kantelaar (one who can bring a new reality and a movement: a genuine innovator (after whom the first followers/ early adopters follow) ánd a connector ánd a strategist in one person; a rare combination.
+This Wiki aims at ChangeMakers ([definition ChangeMaker](https://www.youtube.com/watch?v=cpkRvc-sOKk&feature=youtu.be)) in Urban Development and therefore the society in general. In dutch we speak of [Kantelaar]() (one who can bring a new reality and a movement: a genuine innovator (after whom the first followers/ early adopters follow) ánd a connector ánd a strategist in one person; a rare combination.
+
+                    |              
+------------------- | -------------
+Content from cell 1 | Content from cell 2
+Content in the first column | Content in the second column
 
 Change is not so easy to accomplish. Especially profound change: transition.
 
