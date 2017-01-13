@@ -1,4 +1,5 @@
-Links to our dreams and ideals
+Links to our dreams and ideals.
+In making designs and describing moods or atmospheres, this Dutch site is quite nice: [Doelbeelden](http://www.doelbeelden.nl/).
  
 # Describing Space (hardware) 
 * [Future Street](Future Street)
