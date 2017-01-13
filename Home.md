@@ -1,6 +1,11 @@
-Welcome to the TransitionMatters.github.io wiki!
+##Welcome to the TransitionMatters.github.io wiki!
 
-This Wiki aims at ChangeMakers ([definition ChangeMaker](https://www.youtube.com/watch?v=cpkRvc-sOKk&feature=youtu.be)) in Urban Development and therefore the society in general. In dutch we speak of [Kantelaar](http://www.nederlandkantelt.nl/) (one who can bring a new reality and a movement: a genuine innovator (after whom the first followers/ early adopters follow) ánd a connector ánd a strategist in one person; a rare combination.
+This Wiki aims at **ChangeMakers** 
+([definition ChangeMaker](https://www.youtube.com/watch?v=cpkRvc-sOKk&feature=youtu.be)) 
+in Urban Development and therefore the society in general. 
+In dutch we speak of [Kantelaar](http://www.nederlandkantelt.nl/) 
+(one who can bring a new reality and a movement: a genuine innovator 
+(after whom the first followers/ early adopters follow) ánd a connector ánd a strategist in one person; a rare combination.
 
 ![Who wants change](http://www.leadershipcloseup.com/wp-content/uploads/sites/127/2014/12/Screen-Shot-2014-12-18-at-8.58.16-AM.png)
 
