@@ -8,5 +8,5 @@ In order to achieve thorough change, we need to backcast (as described in The Na
 
 
 
-[List of contributors].
+[List of Contributors](Contributorslist).
 
