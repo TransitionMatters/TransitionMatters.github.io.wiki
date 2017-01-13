@@ -1,4 +1,3 @@
-[A.]
-[B. what is our status quo in Urban Development](B. what is our status quo in Urban Development)
+[A. what is our ideal, our dream](A. what is our ideal, our dream)
 
 [home](Home)
