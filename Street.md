@@ -7,8 +7,8 @@ met als centrale vraag: Hoe kan het Vlaamse landschap weer beleefbaar worden en 
 
 
 
-[Home](Transition Matters Wiki)
 
 [B. what is our status quo in Urban Development](B. what is our status quo in Urban Development)
 
+[home](Home)
 
