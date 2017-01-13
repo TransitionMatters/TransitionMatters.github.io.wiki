@@ -4,6 +4,8 @@ Change is not so easy to accomplish. Especially profound change: transition.
 
 In order to achieve thorough change, we need to backcast (as described in The Natural Step) and know A. what is our ideal, our dream; B. what is our status quo in Urban Development; C. what are creative steps to get from B to A; and then we make a strategy for transition. 
 
+![BackCasting](http://www.naturalstep.ca/sites/default/files/page_sustainability_abcd_600.jpg)
+
  who wants change
 
 
